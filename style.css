@@ -1,0 +1,78 @@
+:root {
+    --bg-dark: #0a1128;
+    --blue-main: #1b3a6b;
+    --blue-bright: #4cc9f0;
+    --blue-light: #a9d6e5;
+    --text-color: #e0f7ff;
+}
+body {
+    font-family: 'VT323', monospace;
+   background-color: var(--bg-dark);
+    color: var(--text-color);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: var(--blue-main);
+    border: 4px solid var(--blue-bright);
+    box-shadow: 6px 6px 0px var(--blue-bright);
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Press Start 2P', cursive;
+    color: var(--blue-bright);
+    margin-bottom: 20px;
+}
+
+#cityInput {
+    font-family: 'VT323', monospace;
+    font-size: 18px;
+    padding: 8px;
+    border: 3px solid var(--blue-bright);
+    background-color: var(--bg-dark);
+    color: var(--text-color);
+    outline: none;
+}
+
+#searchBtn {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 12px;
+    padding: 10px 14px;
+    border: 3px solid var(--blue-bright);
+    background-color: var(--blue-bright);
+    color: var(--bg-dark);
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background-color: var(--blue-light);
+}
+.title-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#weatherResult {
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+#weatherResult h2 {
+    font-family: 'Press Start 2P', cursive;
+    color: #ffd60a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#weatherResult p {
+    margin: 4px 0;
+}
